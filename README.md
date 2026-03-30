@@ -29,5 +29,7 @@ Pay attention when putting on the lid, the battery doesn't have much space with 
 <img src="cad_preview_chrisalisy.png">
 <hr>
 Todo:<br>
-~~Make a gopro attachment case~~ <br>
-Make proper pictures of the trackers
+Make proper pictures of the trackers <br>
+<br>
+Done:<br>
+Make a gopro attachment case
